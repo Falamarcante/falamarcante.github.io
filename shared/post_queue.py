@@ -26,7 +26,9 @@ def compose_caption(item: dict) -> str:
 def make_entry(item: dict, media: list[str]) -> dict:
     platforms = {}
     for platform in item["platforms"]:
-        status = "manual" if platform == "tiktok" and not TIKTOK_AUTOMATED else "pending"
+        # "music": false marks a reel the owner posts by hand with a trending Instagram song: the API skips it
+        by_hand = (platform == "tiktok" and not TIKTOK_AUTOMATED) or (platform == "instagram" and item.get("music") is False)
+        status = "manual" if by_hand else "pending"
         platforms[platform] = {"status": status, "attempts": 0, "published_id": None, "last_error": None}
     return {"id": item["id"], "type": item["type"], "scheduled_at": item["scheduled_at"],
             "caption": compose_caption(item), "media": list(media), "platforms": platforms}

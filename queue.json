@@ -903,5 +903,173 @@
         "last_error": null
       }
     }
+  },
+  {
+    "id": "2026-12-03-r1",
+    "type": "reel",
+    "scheduled_at": "2026-12-03T21:00:00-03:00",
+    "caption": "Pra quem está apaixonado.\nTrechos de livros sobre amor: Luís de Camões, no soneto \"Amor é fogo que arde sem se ver\".\nManda pra quem te faz sentir isso.\n\n#frases #trechosdelivros #amor #camoes #poesia",
+    "media": [
+      "reel.mp4",
+      "cover.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      },
+      "tiktok": {
+        "status": "manual",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-r2",
+    "type": "reel",
+    "scheduled_at": "2026-12-04T21:00:00-03:00",
+    "caption": "Pra quem você cativou?\nTrechos de livros que todo mundo devia reler: Antoine de Saint-Exupéry, em O Pequeno Príncipe (cap. 21).\nManda pra quem você cativou.\n\n#frases #trechosdelivros #opequenoprincipe #livros #amor",
+    "media": [
+      "reel.mp4",
+      "cover.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      },
+      "tiktok": {
+        "status": "manual",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-r3",
+    "type": "reel",
+    "scheduled_at": "2026-12-05T12:00:00-03:00",
+    "caption": "O que você vai fazer hoje?\nFrases de filmes que acordam a gente: John Keating, em Sociedade dos Poetas Mortos (1989).\nO que você vai fazer de extraordinário hoje?\n\n#frases #frasesdefilmes #sociedadedospoetasmortos #filmes #motivacao",
+    "media": [
+      "reel.mp4",
+      "cover.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      },
+      "tiktok": {
+        "status": "manual",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-r4",
+    "type": "reel",
+    "scheduled_at": "2026-12-06T21:00:00-03:00",
+    "caption": "Pra quem você diria sempre?\nTrechos de livros que doem: Severo Snape, em Harry Potter e as Relíquias da Morte (cap. 33).\nManda pra quem é o seu sempre.\n\n#frases #trechosdelivros #harrypotter #snape #livros",
+    "media": [
+      "reel.mp4",
+      "cover.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      },
+      "tiktok": {
+        "status": "manual",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-r5",
+    "type": "reel",
+    "scheduled_at": "2026-12-07T12:00:00-03:00",
+    "caption": "Pra quem vive se cobrando por dentro.\nFrases de filmes que viram atitude: Batman, em Batman Begins (2005).\nO que você fez hoje que te define?\n\n#frases #frasesdefilmes #batman #filmes #motivacao",
+    "media": [
+      "reel.mp4",
+      "cover.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      },
+      "tiktok": {
+        "status": "manual",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-r6",
+    "type": "reel",
+    "scheduled_at": "2026-12-08T21:00:00-03:00",
+    "caption": "Pra quem está numa fase escura.\nFrases de filmes que acendem uma luz: Alvo Dumbledore, em Harry Potter e o Prisioneiro de Azkaban (2004).\nManda pra quem precisa acender a luz.\n\n#frases #frasesdefilmes #harrypotter #dumbledore #filmes",
+    "media": [
+      "reel.mp4",
+      "cover.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      },
+      "tiktok": {
+        "status": "manual",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-r7",
+    "type": "reel",
+    "scheduled_at": "2026-12-09T21:00:00-03:00",
+    "caption": "Pra quem é sua alma gêmea?\nTrechos de livros sobre amor: Emily Brontë, em O Morro dos Ventos Uivantes (cap. 9).\nManda pra sua alma gêmea.\n\n#frases #trechosdelivros #amor #livros #ventosuivantes",
+    "media": [
+      "reel.mp4",
+      "cover.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "manual",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      },
+      "tiktok": {
+        "status": "manual",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
   }
 ]
