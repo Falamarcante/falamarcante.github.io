@@ -64,6 +64,11 @@ class InstagramClient:
         self.wait_until_ready(container_id)
         return self._post(f"{self.user_id}/media_publish", creation_id=container_id)["id"]
 
+    def find_published(self, caption: str) -> str | None:
+        """Id of a recent post with exactly this caption, if one went out on an attempt that reported an error."""
+        recent = self._get(f"{self.user_id}/media", fields="id,caption", limit=10).get("data", [])
+        return next((media["id"] for media in recent if (media.get("caption") or "").strip() == caption.strip()), None)
+
     def publish_reel(self, video_url: str, caption: str, cover_url: str | None = None) -> str:
         cover = {"cover_url": cover_url} if cover_url else {}
         container = self._post(f"{self.user_id}/media", media_type="REELS", video_url=video_url,

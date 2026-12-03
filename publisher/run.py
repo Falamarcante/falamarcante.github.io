@@ -56,6 +56,20 @@ def publish_due(queue, client, base_url, now, *, only=None, dry_run=False, log=p
         if dry_run:
             log(f"DRY-RUN {entry['scheduled_at']} {entry['type']} {entry['id']} -> {urls}")
             continue
+        if entry["platforms"]["instagram"]["attempts"]:
+            # A 403 rate limit after media_publish left the post live but marked failed, and the retries posted it
+            # 3 times (2026-11-22/24). Before retrying, check the profile; if that check fails, wait for the next run.
+            try:
+                existing = client.find_published(entry["caption"])
+            except (InstagramError, requests.RequestException) as exc:
+                log(f"skip {entry['id']} this run: could not check for an earlier post ({exc})")
+                continue
+            if existing:
+                mark_published(entry, "instagram", existing)
+                result.published.append(entry["id"])
+                log(f"already live {entry['id']} -> {existing}")
+                on_change()
+                continue
         try:
             published_id = _publish(client, entry, urls)
         except InstagramError as exc:
