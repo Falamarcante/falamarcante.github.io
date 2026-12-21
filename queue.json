@@ -1239,5 +1239,173 @@
         "last_error": null
       }
     }
+  },
+  {
+    "id": "2026-12-22-r1",
+    "type": "reel",
+    "scheduled_at": "2026-12-22T12:00:00-03:00",
+    "caption": "Pra quem vive aceitando pouco.\nFrases de séries que abrem os olhos: Roy Kent, em Ted Lasso (T2E1).\nManda pra quem merece muito mais do que tem recebido.\nVocê já se contentou com o mais ou menos?\n\n#frases #frasesdeseries #tedlasso #series #amorproprio",
+    "media": [
+      "reel.mp4",
+      "cover.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      },
+      "tiktok": {
+        "status": "manual",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-22-r2",
+    "type": "reel",
+    "scheduled_at": "2026-12-23T21:00:00-03:00",
+    "caption": "Quem te entende de verdade?\nFrases de filmes de amor: Celine, em Antes do Amanhecer (1995).\nSalva pra lembrar do que faz uma conversa valer a noite inteira.\nCom quem você conversa até perder a hora?\n\n#frases #frasesdefilmes #antesdoamanhecer #amor #filmes",
+    "media": [
+      "reel.mp4",
+      "cover.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      },
+      "tiktok": {
+        "status": "manual",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-22-r3",
+    "type": "reel",
+    "scheduled_at": "2026-12-24T12:00:00-03:00",
+    "caption": "Pra quem teve um ano difícil.\nFrases de filmes que a gente leva pra vida: o Imperador, em Mulan (1998).\nManda pra quem floresceu mesmo assim.\nO que você aprendeu com o seu ano?\n\n#frases #frasesdefilmes #mulan #filmes #motivacao",
+    "media": [
+      "reel.mp4",
+      "cover.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      },
+      "tiktok": {
+        "status": "manual",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-22-r4",
+    "type": "reel",
+    "scheduled_at": "2026-12-25T21:00:00-03:00",
+    "caption": "Com quem você divide a vida?\nFrases de filmes pra lembrar perto de quem a gente ama: Tim, em Questão de Tempo (2013).\nNatal é um bom dia pra dizer isso em voz alta.\nQuem está nessa viagem com você?\n\n#frases #frasesdefilmes #questaodetempo #amor #filmes",
+    "media": [
+      "reel.mp4",
+      "cover.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      },
+      "tiktok": {
+        "status": "manual",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-22-r5",
+    "type": "reel",
+    "scheduled_at": "2026-12-26T21:00:00-03:00",
+    "caption": "Pra quem nunca saiu do seu lado.\nTrechos de livros sobre amizade: Mário Quintana, em Porta Giratória, \"Da amizade\".\nManda pra aquela amizade que atravessou o ano com você.\nHá quanto tempo vocês são amigos?\n\n#frases #trechosdelivros #marioquintana #amizade #livros",
+    "media": [
+      "reel.mp4",
+      "cover.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      },
+      "tiktok": {
+        "status": "manual",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-22-r6",
+    "type": "reel",
+    "scheduled_at": "2026-12-27T12:00:00-03:00",
+    "caption": "Pra quem não teve um começo fácil.\nFrases de filmes que abraçam a gente: a Adivinha, em Kung Fu Panda 2 (2011).\nSalva pra reler quando o passado pesar.\nO que você construiu apesar do começo?\n\n#frases #frasesdefilmes #kungfupanda #filmes #motivacao",
+    "media": [
+      "reel.mp4",
+      "cover.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "manual",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      },
+      "tiktok": {
+        "status": "manual",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-22-r7",
+    "type": "reel",
+    "scheduled_at": "2026-12-28T21:00:00-03:00",
+    "caption": "O que você quer de 2027?\nTrechos de livros pra começar de novo: J. R. R. Tolkien, em A Sociedade do Anel, livro 1, cap. 2.\nSegue a Fala Marcante pra ler uma frase por dia.\nO que você vai fazer com o tempo que vem aí?\n\n#frases #trechosdelivros #osenhordosaneis #livros #motivacao",
+    "media": [
+      "reel.mp4",
+      "cover.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      },
+      "tiktok": {
+        "status": "manual",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
   }
 ]
